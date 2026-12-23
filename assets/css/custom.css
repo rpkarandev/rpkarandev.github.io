@@ -62,6 +62,46 @@ body {
     border: 1px solid rgba(15, 61, 62, 0.18);
 }
 
+/* Profile icon row. These were five different visual languages: an <img> with
+   ORCID green, an inline SVG in Google blue, and three icon-font glyphs in
+   LinkedIn blue, GitHub near-black and theme teal -- two filled discs beside three
+   bare glyphs, at three different optical sizes. They are now one set: a 30px teal
+   disc each, driven by currentColor so the row re-colours from a single property. */
+.social-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 6px;
+}
+.social-links a {
+    color: var(--primary);
+    display: inline-flex;
+    line-height: 0;
+}
+.social-links a:hover {
+    color: var(--accent-text);
+}
+.social-links .si {
+    width: 30px;
+    height: 30px;
+    display: block;
+}
+.social-links .si-chip {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: currentColor;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+.social-links .si-chip i {
+    font-size: 18px;
+    line-height: 1;
+    color: #fff;
+}
+
 /* Timeline / talk dates. These were <a> tags with no href, so Bootstrap painted
    them link-blue and they looked clickable. They are now spans; this gives them the
    same treatment .news-date already uses for the same job. */

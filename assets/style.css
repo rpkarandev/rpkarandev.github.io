@@ -105,20 +105,12 @@ p, li { font-size: 1rem; }
 }
 
 .social-links a {
-    color: white;
-    margin: 0 10px;
     text-decoration: none;
-    font-size: 1.1em;
     transition: color 0.3s;
 }
-
-.social-links a:hover {
-    color: #ddd;
-}
-.social-links a img, .social-links  a i, .social-links  a svg {
-    color: #ddd;
-    height:34px;margin-right: -16px; margin-bottom: -6px; vertical-align:text-bottom;
-}
+/* Icon sizing and colour now live in custom.css (.social-links / .si / .si-chip).
+   The old rule here set height:34px with margin-right:-16px to claw back the gap,
+   which gave the three icon-font glyphs a different optical size from the two SVGs. */
 
 
 /* Skills Progress Bar */
