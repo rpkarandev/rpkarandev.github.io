@@ -68,9 +68,6 @@ exclude:
   - Gemfile.lock
   - README.md
 
-sass:
-    style: compressed
-    sass_dir: _sass
 
 scholar:
   style: modern-language-association
