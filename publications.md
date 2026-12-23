@@ -35,7 +35,7 @@ description: Peer-reviewed publications and preprints by R. Prabakaran in comput
 {% endif %}
 
 <section class="box-content" style="width:100%">
-<div class="publication-wrapper" style="text-align: justify;text-justify: inter-word;">
+<div class="publication-wrapper" style="">
 
   <p class="pub-legend" style="font-size:0.85em;color:#666;">* corresponding author. <strong>Bold</strong> = R. Prabakaran.</p>
 

@@ -1,11 +1,10 @@
-/* General Reset 
- {
-    margin: 0;
-    padding: 0;
+/* General Reset.
+   Bootstrap already applies this reset, so the page does not visibly change; it is
+   stated here so the layout does not silently depend on a vendor file. The 820px
+   .container rule in custom.css insets with padding and assumes border-box. */
+*, *::before, *::after {
     box-sizing: border-box;
-    /*font-family: 'Arial', sans-serif; 
 }
-*/
 
 .icon:before {
     -moz-osx-font-smoothing: grayscale;
@@ -57,13 +56,15 @@ p, li { font-size: 1rem; }
 
 .container {
     display: flex;
-    margin: 20px;
     gap: 20px;
     justify-content: center;
     margin: 20px auto;
 }
 
 .skills-sidebar {
+    /* NOTE: this renders at roughly 25%, not 50%. .box-content inside .main-content
+       carries flex:1 and claims the slack, so this 50% is only a flex-basis hint.
+       Left as-is deliberately: correcting the number would change the layout. */
     width: 50%;
     background: white;
     padding: 20px;
