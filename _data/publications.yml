@@ -26,6 +26,16 @@
   category: Biological Language Models, Uncertainty & Metagenomics
   doi: 10.1093/nar/gkaf836
   selected: true
+- Authors: 'Li, T; Prabakaran, R; Tawfiq, R; Guintu, F; Yang, C; Bromberg, Yana; '
+  Title: 'In Other Words: Learning When to Trust Generated Protein Function Descriptions'
+  Publication: bioRxiv
+  Volume: ''
+  Number: ''
+  Pages: '2026.10.15.757758'
+  Year: '2026'
+  Publisher: Cold Spring Harbor Laboratory
+  category: Protein Function & Variant Effect Prediction
+  doi: 10.64898/2026.10.15.757758
 - Authors: 'Prabakaran, R; Bromberg, Yana; '
   Title: 'Functional profiling of the sequence stockpile: a protein pair-based assessment
     of in silico prediction tools'
@@ -272,12 +282,12 @@
   doi: 10.64898/2026.06.09.731090
 - Authors: 'Prabakaran, R*; Bromberg, Yana*; '
   Title: 'REFinder: Mining new enzymes from metagenomes'
-  Publication: bioRxiv
-  Volume: ''
+  Publication: Pacific Symposium on Biocomputing
+  Volume: '32'
   Number: ''
-  Pages: '2026.10.01.756075'
-  Year: '2026'
-  Publisher: Cold Spring Harbor Laboratory
+  Pages: '205-220'
+  Year: '2027'
+  Publisher: World Scientific Publishing Co.
   category: Biological Language Models, Uncertainty & Metagenomics
-  doi: 10.64898/2026.10.01.756075
+  doi: 10.1142/9789819843022_0016
   selected: true
